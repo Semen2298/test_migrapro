@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Миграционные услуги в Москве и Московской области">
+  <title>МиграПро — миграционные услуги</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__container">
+      <div class="header__top">
+        <a class="header__logo" href="#" aria-label="МиграПро — на главную">
+          <img src="assets/img/logo.png" width="168" height="35" alt="МиграПро — Российское миграционное агентство">
+        </a>
+
+        <div class="header__contacts">
+          <div class="header__socials" aria-label="Мессенджеры">
+            <a class="header__social-link" href="#" aria-label="Написать в WhatsApp">
+              <img src="assets/img/whatsapp.svg" width="24" height="24" alt="">
+            </a>
+            <a class="header__social-link" href="#" aria-label="Написать в Telegram">
+              <img src="assets/img/telegram.svg" width="24" height="24" alt="">
+            </a>
+          </div>
+
+          <div class="header__phone-group">
+            <a class="header__phone" href="tel:+74958590051">+7 (495) 859-00-51</a>
+            <span class="header__schedule">Пн–Пт: 09:00–18:00</span>
+          </div>
+
+          <a class="button button--consultation" href="#consultation">Бесплатная консультация</a>
+        </div>
+
+        <div class="header__mobile-controls">
+          <a class="header__mobile-button" href="tel:+74958590051" aria-label="Позвонить">
+            <img class="header__mobile-icon" src="assets/img/phone-mob.svg" width="30" height="30" alt="">
+          </a>
+          <button class="header__mobile-button" type="button" aria-expanded="false" aria-controls="services-menu"
+            data-menu-toggle>
+            <img class="header__mobile-icon" src="assets/img/burgermenu.svg" width="30" height="30" alt="">
+            <span class="visually-hidden">Открыть меню</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header__bottom">
+        <nav class="navigation" aria-label="Основная навигация">
+          <ul class="navigation__list">
+            <li class="navigation__item navigation__item--parent">
+              <a class="navigation__link" href="#services" aria-expanded="false" aria-controls="services-menu"
+                data-menu-toggle>Услуги</a>
+            </li>
+            <li class="navigation__item"><a class="navigation__link" href="#employers">Работодателям</a></li>
+            <li class="navigation__item"><a class="navigation__link" href="#about">О нас</a></li>
+            <li class="navigation__item"><a class="navigation__link" href="#knowledge">База знаний</a></li>
+            <li class="navigation__item"><a class="navigation__link" href="#reviews">Отзывы</a></li>
+            <li class="navigation__item"><a class="navigation__link" href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="rating" aria-label="Рейтинг 4,8 на Яндекс.Картах и 2ГИС">
+          <span class="rating__stars" aria-hidden="true">★★★★★</span>
+          <span class="rating__text"><span>4,8</span> на Яндекс.Картах и 2ГИС</span>
+        </div>
+      </div>
+
+      <nav class="services-menu" id="services-menu" aria-label="Услуги" hidden>
+        <div class="services-menu__panel">
+          <ul class="services-menu__list">
+            <li class="services-menu__item">
+              <a class="services-menu__link" href="#rvp">
+                <span class="services-menu__title">РВП</span>
+                <span class="services-menu__description">Разрешение на временное проживание</span>
+              </a>
+            </li>
+            <li class="services-menu__item">
+              <a class="services-menu__link" href="#vnzh">
+                <span class="services-menu__title">ВНЖ</span>
+                <span class="services-menu__description">Вид на жительство, бессрочный</span>
+              </a>
+            </li>
+            <li class="services-menu__item">
+              <a class="services-menu__link" href="#citizenship">
+                <span class="services-menu__title">Гражданство РФ</span>
+                <span class="services-menu__description">Общий и упрощенный порядок</span>
+              </a>
+            </li>
+            <li class="services-menu__item">
+              <a class="services-menu__link" href="#repatriation">
+                <span class="services-menu__title">Репатриация</span>
+                <span class="services-menu__description">Программа возвращения соотечественников</span>
+              </a>
+            </li>
+            <li class="services-menu__item">
+              <a class="services-menu__link" href="#entry-ban">
+                <span class="services-menu__title">Запрет на въезд и депортация</span>
+                <span class="services-menu__description">Обжалование и снятие ограничений</span>
+              </a>
+            </li>
+            <li class="services-menu__item">
+              <a class="services-menu__link" href="#deportation">
+                <span class="services-menu__title">Запрет на въезд и депортация</span>
+                <span class="services-menu__description">Обжалование и снятие ограничений</span>
+              </a>
+            </li>
+            <li class="services-menu__item">
+              <a class="services-menu__link" href="#lawyer">
+                <span class="services-menu__title">Консультация миграционного юриста</span>
+                <span class="services-menu__description">Разбор ситуации и план действий</span>
+              </a>
+            </li>
+          </ul>
+          <a class="services-menu__all-link" href="#services">
+            <span>Все услуги и цены</span>
+            <span class="button__arrow" aria-hidden="true"></span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__container">
+        <figure class="hero__media">
+          <img class="hero__image" src="assets/img/hero-img.png" width="1536" height="1024"
+            alt="Паспорт Российской Федерации, государственные символы и флаг России">
+        </figure>
+
+        <div class="hero__intro">
+          <h1 class="hero__title" id="hero-title">Миграционные услуги в Москве и Московской области</h1>
+          <p class="hero__description">РВП, ВНЖ, гражданство РФ: собираем полный пакет документов и ведём дело
+            до результата. Компаниям — легальное оформление иностранных сотрудников.</p>
+          <p class="hero__prompt">Выберите свой путь.</p>
+        </div>
+
+        <div class="hero__body">
+          <div class="hero__cards">
+            <article class="service-card" id="services">
+              <div class="service-card__content">
+                <p class="service-card__label">Иностранным гражданам</p>
+                <h2 class="service-card__title">Оформляю статус себе или семье</h2>
+                <p class="service-card__description">РВП, ВНЖ, гражданство РФ. Проверим основание, соберём документы,
+                  подадим без ошибок. Не знаете, с чего начать — начните с консультации.</p>
+              </div>
+              <div class="service-card__actions">
+                <a class="button button--primary" href="#consultation">Бесплатная консультация</a>
+                <a class="button button--secondary" href="#prices">Смотреть услуги и цены</a>
+              </div>
+            </article>
+
+            <article class="service-card" id="employers">
+              <div class="service-card__content">
+                <p class="service-card__label">Работодателям</p>
+                <h2 class="service-card__title">Оформляю иностранных сотрудников</h2>
+                <p class="service-card__description">Разрешения на работу, ВКС, кадровые уведомления в МВД. Более 10 лет
+                  в миграционном праве, работаем с компаниями Москвы и области.</p>
+              </div>
+              <div class="service-card__actions service-card__actions--single">
+                <a class="button button--primary" href="#employer-solutions">
+                  <span>Решение для работодателей</span>
+                  <span class="button__arrow" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <aside class="office-card" aria-label="География работы">
+            <p class="office-card__text">ОФИСЫ В ПОДОЛЬСКЕ И ОДИНЦОВО</p>
+            <p class="office-card__text">РАБОТАЕМ ПО МОСКВЕ И МОСКОВСКОЙ ОБЛАСТИ</p>
+          </aside>
+        </div>
+
+        <section class="stats" aria-labelledby="stats-title">
+          <h2 class="visually-hidden" id="stats-title">Показатели компании</h2>
+          <article class="stats__item">
+            <span class="stats__icon" aria-hidden="true">
+              <img src="assets/img/badge-check.svg" width="24" height="24" alt="">
+            </span>
+            <div class="stats__content">
+              <h3 class="stats__value">Более 10 лет</h3>
+              <p class="stats__description">помогаем с миграционными документами</p>
+            </div>
+          </article>
+
+          <article class="stats__item">
+            <span class="stats__icon" aria-hidden="true">
+              <img src="assets/img/clipboard-check.svg" width="24" height="24" alt="">
+            </span>
+            <div class="stats__content">
+              <h3 class="stats__value">6 000+</h3>
+              <p class="stats__description">оформлений по РВП, ВНЖ и гражданству</p>
+            </div>
+          </article>
+
+          <article class="stats__item">
+            <span class="stats__icon" aria-hidden="true">
+              <img src="assets/img/building.svg" width="24" height="24" alt="">
+            </span>
+            <div class="stats__content">
+              <h3 class="stats__value">2 офиса</h3>
+              <p class="stats__description">Подольск
+                и Одинцово: приём рядом с домом,
+                без поездки в центр</p>
+            </div>
+          </article>
+
+          <article class="stats__item">
+            <span class="stats__icon" aria-hidden="true">
+              <img src="assets/img/star.svg" width="24" height="24" alt="">
+            </span>
+            <div class="stats__content">
+              <h3 class="stats__value">4,8</h3>
+              <p class="stats__description">рейтинг
+                на Яндекс.Картах
+                и 2ГИС</p>
+            </div>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
